@@ -1,1 +1,25 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-black;
+}
+
+.team-section {
+  background-image: url("/assets/images/our-team-background-img.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.about-section {
+  background-image: url("/assets/images/background-stars.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.marriage-section {
+    background-image: url("/assets/images/marriage.jpg");
+    background-size: cover;
+    background-position: center;
+  }
