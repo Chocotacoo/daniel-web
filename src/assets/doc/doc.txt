@@ -1,5 +1,18 @@
 npm -v : 11.0.0
 npde -v: v22.13.1
+ng v: 
+Package                         Version
+---------------------------------------------------------
+@angular-devkit/architect       0.1703.11
+@angular-devkit/build-angular   17.3.11
+@angular-devkit/core            17.3.11
+@angular-devkit/schematics      17.3.11
+@angular/cli                    17.3.11
+@schematics/angular             17.3.11
+rxjs                            7.8.1
+typescript                      5.4.5
+zone.js                         0.14.10
+
 npm install
 
 FIREBASE
