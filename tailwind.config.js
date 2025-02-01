@@ -32,7 +32,7 @@ module.exports = {
       }
     },
     fontFamily: {
-      titleNameStyle: ["Bebas Neue", "serif"],
+      titleNameStyle: ["Fugaz One", "serif"],
       paraTextStyle: ["Playwrite IN", "serif"],
       headingTextStyle: ["Bebas Neue", "serif"],
     }
